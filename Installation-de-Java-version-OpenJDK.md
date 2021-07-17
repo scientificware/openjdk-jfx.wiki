@@ -1,4 +1,11 @@
 ![logo_jdk_java_net](https://user-images.githubusercontent.com/19194678/47614657-89218580-daa3-11e8-9d37-b4764e9d80db.png)
+ 
+# Alternatives :
+
+![logo_javaalmanac](https://user-images.githubusercontent.com/19194678/126044815-f6f14010-b14b-4bc9-bdcc-40fb6c277bc0.png)
+
+L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs distributeurs.
+[The Java Version Almanac](https://javaalmanac.io/)
 
 # Windows 10 :
 - Télécharger la dernière version : à partir du site [jdk.java.net/](http://jdk.java.net/)
