@@ -2,10 +2,31 @@
  
 # Alternatives :
 
+Liste des distributeurs 
+
+Distribution|TCK|Distributeur|Pays|Licence|Platformes
+----|----|----|----|----|----
+AdoptOpenJDK||[Fondation Eclipse](https://adoptopenjdk.net/)|Belgique, Canada, Allemagne|Open Source| 	
+Azul Zulu Build of OpenJDK||[Azul](https://www.azul.com/)|?|Open Source|
+Azul Zulu Prime Build of OpenJDK (formerly Zing)||[Azul](https://www.azul.com/)|?|Commercial|
+Corretto||[Amazon](https://docs.aws.amazon.com/corretto/index.html)|États-Unis|Open Source| 	
+Dragonwell||[Alibaba](https://www.alibabagroup.com)|Chine|Open Source|
+Liberica||[BellSoft](https://bell-sw.com/)|États-Unis, Russie|Open Source|
+Microsoft Build of OpenJDK||[Microsoft](https://docs.microsoft.com/en-gb/java/openjdk/download)|États-Unis|Open Source|
+OpenJDK||[Oracle](https://www.oracle.com/java/)|?|Open Source|
+Oracle JDK||[Oracle](https://www.oracle.com/java/)|États-Unis|Commercial|
+Red Hat Build of OpenJDK||[Red Hat](https://developers.redhat.com/products/openjdk/overview)|États-Unis|Open Source|
+SapMachine||[SAP](https://sap.github.io/SapMachine/)|Allemagne|Open Source|
+
 ![logo_javaalmanac](https://user-images.githubusercontent.com/19194678/126044815-f6f14010-b14b-4bc9-bdcc-40fb6c277bc0.png)
 
 L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs distributeurs.
 [The Java Version Almanac](https://javaalmanac.io/)
+
+# Informations diverses sur l'univers OpenJDK
+![logo_foojay](https://user-images.githubusercontent.com/19194678/126045002-2f508cf8-5c26-42e6-9e4a-644bd77ce1bf.png)
+
+[Foojay **F**riends **O**f **O**pen**J**DK](https://foojay.io)
 
 # Windows 10 :
 - Télécharger la dernière version : à partir du site [jdk.java.net/](http://jdk.java.net/)
