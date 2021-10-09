@@ -10,7 +10,29 @@
   Hash      : C298E62B9FE1937DE773972455E03CD756832ED9835E3C07CE25750C4EFEE5052D1B6F5C46D4ACBCF03778CCD696540D999E194924F5BE1E93E8DA12ED69DC2B
   Path      : C:\Users\ScientificWare\Downloads\Apache-NetBeans-12.5-bin-windows-x64.exe
   ```
-⚠️ La commande `certutil` le fonctionne plus sous PowerShell.
+- Utilisation de Get-FileHash 
+  ```
+  Get-FileHash
+     [-Path] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-LiteralPath] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-InputStream] <Stream>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+⚠️ La commande `certutil` semble ne plus fonctionner sous PowerShell.
 - Sous windows : `certutil.exe -hashfile Apache-NetBeans-12.0-bin-windows-x64.exe SHA512`
 - Utilisation de certutil :
   ```
