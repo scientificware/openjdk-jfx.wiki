@@ -4,6 +4,7 @@
 
 # Windows 10 :
 - Sous windows :`Get-FileHash Apache-NetBeans-12.5-bin-windows-x64.exe -Algorithm SHA512 | Format-List`
+  - Valeurs acceptées pour le paramètre `-Algorithm` : `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`.
 
   ```
   Algorithm : SHA512
