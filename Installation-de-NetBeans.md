@@ -3,6 +3,14 @@
 - Vérification d'intégrité du fichier téléchargé avec : `certutil`
 
 # Windows 10 :
+- Sous windows :`Get-FileHash Apache-NetBeans-12.5-bin-windows-x64.exe -Algorithm SHA512 | Format-List`
+
+  ```
+  Algorithm : SHA512
+  Hash      : C298E62B9FE1937DE773972455E03CD756832ED9835E3C07CE25750C4EFEE5052D1B6F5C46D4ACBCF03778CCD696540D999E194924F5BE1E93E8DA12ED69DC2B
+  Path      : C:\Users\ScientificWare\Downloads\Apache-NetBeans-12.5-bin-windows-x64.exe
+  ```
+⚠️ La commande `certutil` le fonctionne plus sous PowerShell.
 - Sous windows : `certutil.exe -hashfile Apache-NetBeans-12.0-bin-windows-x64.exe SHA512`
 - Utilisation de certutil :
   ```
