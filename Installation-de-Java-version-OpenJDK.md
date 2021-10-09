@@ -30,6 +30,38 @@ L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs 
 
 # Windows 10 :
 - Télécharger la dernière version : à partir du site [jdk.java.net/](http://jdk.java.net/)
+- Vérifier la signature avec : `Get-FileHash`.
+  > Exemple : `Get-FileHash openjdk-17_windows-x64_bin.zip -Algorithm SHA256 | Format-List`
+  - Valeurs acceptées pour le paramètre `-Algorithm` : `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`.
+  - Sortie sur la console pour la commande donnée en exemple ci-dessus :
+  ```
+  Algorithm : SHA256
+  Hash      : E88B0DF00021C9D266BB435C9A95FDC67D1948CCE4518DAF85C234907BD393C5
+  Path      : C:\Users\ScientificWare\AppData\Local\Temp\openjdk-17_windows-x64_bin.zipe
+  ```
+- Utilisation de Get-FileHash 
+  ```
+  Get-FileHash
+     [-Path] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-LiteralPath] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-InputStream] <Stream>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+⚠️ La commande `certutil` semble ne plus fonctionner sous PowerShell.
 - Vérifier la signature avec : `certutil`.
   > Exemple : `certutil -hashfile openjdk-15_windows-x64_bin.zip SHA256`
 - Utilisation de certutil :
