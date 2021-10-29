@@ -37,7 +37,7 @@ L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs 
   ```
   Algorithm : SHA256
   Hash      : E88B0DF00021C9D266BB435C9A95FDC67D1948CCE4518DAF85C234907BD393C5
-  Path      : C:\Users\ScientificWare\AppData\Local\Temp\openjdk-17_windows-x64_bin.zipe
+  Path      : C:\Users\ScientificWare\AppData\Local\Temp\openjdk-17_windows-x64_bin.zip
   ```
 - Utilisation de Get-FileHash 
   ```
