@@ -1,6 +1,13 @@
 
 # Windows 10 :
 - Télécharger Oracle Virtual Box : [www.virtualbox.org](https://www.virtualbox.org/)
+- Vérifier l'intégrité de l'installateur avec `Get-FileHash`
+  > Exemple : `Get-FileHash VirtualBox-6.1.28-147628-Win.exe -Algorithm SHA256 | Format-List`
+  ```
+  Algorithm : SHA256
+  Hash      : 203AD327E958140764BE46CF543039B156C6028D9E3F80260F57068D461D0955
+  Path      : C:\Users\ScientificWare\Downloads\VirtualBox-6.1.28-147628-Win.exe
+  ``
 - Vérifier l'integrité de l'ISO avec : certutils
   > Exemple : `certutil -hashfile VirtualBox-6.0.8-130520-Win.exe SHA256`
 - Télécharger Mageia OS [www.mageia.org](https://www.mageia.org)
