@@ -31,7 +31,7 @@ L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs 
 # Windows 10 :
 - Télécharger la dernière version : à partir du site [jdk.java.net/](http://jdk.java.net/)
 - Vérifier la signature avec : `Get-FileHash`.
-  > Exemple : `Get-FileHash openjdk-17_windows-x64_bin.zip -Algorithm SHA256 | Format-List`
+  > Exemple : `Get-FileHash openjdk-17.0.1_windows-x64_bin.zip -Algorithm SHA256 | Format-List`
   - Valeurs acceptées pour le paramètre `-Algorithm` : `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`.
   - Sortie sur la console pour la commande donnée en exemple ci-dessus :
   ```
