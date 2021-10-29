@@ -1,9 +1,41 @@
 ![python](https://user-images.githubusercontent.com/19194678/91661338-b1cd9880-eadb-11ea-932a-25000af1b949.png)
 - Télécharger la dernière version : à partir du site [Python](https://www.python.org)
-- Vérification d'intégrité du fichier téléchargé avec : `certutil`
-
+- Vérification d'intégrité du fichier téléchargé :
 # Windows 10 :
-- Sous windows : `certutil.exe -hashfile python-3.8.5-amd64.exe MD5`
+- Vérifier la signature avec : `Get-FileHash`.
+  > Exemple : `Get-FileHash python-3.10.0-amd64.exe -Algorithm MD5 | Format-List`
+  - Valeurs acceptées pour le paramètre `-Algorithm` : `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`.
+  - Sortie sur la console pour la commande donnée en exemple ci-dessus :
+  ```
+  Algorithm : MD5
+  Hash      : C3917C08A7FE85DB7203DA6DCAA99A70
+  Path      : C:\Users\ScientificWare\Downloads\python-3.10.0-amd64.exe
+  ```
+- Utilisation de Get-FileHash 
+  ```
+  Get-FileHash
+     [-Path] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-LiteralPath] <String[]>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+  ```
+  Get-FileHash
+     [-InputStream] <Stream>
+     [[-Algorithm] <String>]
+     [<CommonParameters>]
+  ```
+
+⚠️ La commande `certutil` semble ne plus fonctionner sous PowerShell.
+- Vérifier la signature avec :
+  > Exemple : `certutil.exe -hashfile python-3.10.0-amd64.exe MD5`
 - Utilisation de certutil :
   ```
   Utilisation :
