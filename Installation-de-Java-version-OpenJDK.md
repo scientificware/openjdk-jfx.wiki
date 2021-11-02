@@ -87,7 +87,7 @@ L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs 
 - Extraire l'archive dans `C:\Program Files\Java`
 - Mettre à jour les chemins :
   - Depuis une console de commande : 
-    - `setx /M PATH "C:\Program Files\Java\jdk-17.0.1\bin;%PATH%"`
+    - :warning: Ne pas utiliser la commande suivante :`setx /M PATH "C:\Program Files\Java\jdk-17.0.1\bin;%PATH%"` pour mettre à jour la variable PATH (en mode console administrateur). Il y a un risque de troncature de la chaine `Path` à 1024 caractères et par conséquent une perte de configuration. Privilégier l'interface graphique par l'intermédiaire de `Paramètres`, `Système`, `Informations système`, `Paramètres avancés du système`, `Variables d'environnement`, sélectionner `Path` dans `Variables système`, Modifier, Nouveau puis Parcourir jusqu'aux chemins à ajouter.
     - `setx /M JAVA_HOME "C:\Program Files\Java\jdk-17.0.1"`
   - Depuis l'interface graphique de Windows :
     - ![scsh_paremetres](https://user-images.githubusercontent.com/19194678/47615031-a8231600-daa9-11e8-845a-22185dd5dcef.png)
