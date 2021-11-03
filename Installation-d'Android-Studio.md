@@ -34,7 +34,8 @@ Android Studio
     3. Note that we recommend to store data cache ("system" directory) on a disk
      with at least 1GB of free space.
 
-### Mise à jour d'`adb` (Android Debug Bridge).
+### Installation et Mise à jour d'`adb` (Android Debug Bridge).
+- ⚠️ `adb` n'est pas disponible par défaut dans l'installation d'Android Studio. L'application fait partie du `SDK Platform-Tools` package. Procéder en utilisant le protocole de mise à jour ci-dessous et en sélectionnant `Android SDK Command-Line Tools (latest)`.
 - Il est arrivé qu'un message indiquant que `adb` était obsolète s'affiche.
 - Apparemment, la mise à jour d'`adb` n'est pas automatique lorsqu'on télécharge un nouveau SDK.
 - File > Settings > Appearance & Behavior > Androit SDK > (onglet) SDK Tools > (coher) Show Package Details.
