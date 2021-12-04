@@ -11,8 +11,11 @@ Bien que OpenJFX ait été dissocié de OpenJDK, deux fournisseurs continuent à
 
 # Windows 10 :
 - Télécharger la dernière version : à partir du site [openjfx.io](https://openjfx.io/)
-- Extraire l'archive dans `C:\Program Files\Java`
-- Vérifier la signature avec : `certutil`.
+- Vérifier la signature avec : `Get-FileHash`.
+  > Exemple : `Get-FileHash openjfx-17.0.1_windows-x64_bin-sdk.zip -Algorithm SHA256 | Format-List`
+- Extraire l'archive dans `C:\Program Files\JavaFX`
+
+- ⚠️ L'utilisation de `certutil` ne semble plus fonctionner. Vérifier la signature avec : `certutil`.
   > Exemple : `certutil -hashfile openjdk-11.0.1_windows-x64_bin.zip SHA256`
 - Utilisation de certutil :
   ```
