@@ -13,7 +13,7 @@ Android Studio
 
 ### Instructions d'installation
 
-  0. Pour une mise à jour renommer le dossier android-studio déjà présent dans le dossier de l'ancienne installation (ici /home/scientificwaredev). Le renommer en utilisant en prefixe le numéro de l'ancienne version (par exemple android-studio_4.2.2).
+  0. Pour une mise à jour, renommer le dossier android-studio déjà présent dans le dossier de l'ancienne installation (ici /home/scientificwaredev). Utiliser en suffixe le numéro de l'ancienne version (par exemple android-studio_4.2.2).
 
   1. Unpack the Android Studio distribution archive that you downloaded where you wish to install the program. We will refer to this
      location as your {installation home}.
