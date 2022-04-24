@@ -11,13 +11,13 @@ Télécharger Android Studio à partir du site [android.com](https://developer.a
 
 Android Studio
 
-INSTALLATION INSTRUCTIONS
-===============================================================================
-  0. Pour une mise à jour renommer le dossier android-studio déjà présent dans le dossier de l'ancienne installation (ici /home/scientificwaredev). Le renommer en utilisant en prefixe le numéro de l'ancienne version (par exemple android-studio_4.2.2)
+### Instructions d'installation
+
+  0. Pour une mise à jour renommer le dossier android-studio déjà présent dans le dossier de l'ancienne installation (ici /home/scientificwaredev). Le renommer en utilisant en prefixe le numéro de l'ancienne version (par exemple android-studio_4.2.2).
 
   1. Unpack the Android Studio distribution archive that you downloaded where you wish to install the program. We will refer to this
      location as your {installation home}.
-     Emplacement choisi : /home/scientificwaredev (le Dossier Personnel)
+     Emplacement choisi : /home/scientificwaredev (le Dossier Personnel).
 
   2. To start the application, open a console, cd into "{installation home}/bin" and type:
 
