@@ -1,6 +1,17 @@
 ![logo_appache_netbeans](https://user-images.githubusercontent.com/19194678/50519061-5272e600-0ab9-11e9-9794-6e8b85006c2b.png)
 - Télécharger la dernière version : à partir du site [Apache NetBeans](https://netbeans.apache.org/)
 - Vérification d'intégrité du fichier téléchargé avec : `certutil`
+- ⚠️ Sous Windows, pour éviter tout problème d'encodage lors des commits, repérer le nom et le chemin d'accès choisis lors de l'installation. Dans le fichier etc/netbeans.conf rajouter `-J-Dfile.encoding=UTF-8` dans liste des options, pour obtenir. 
+      ```
+      ...
+      netbeans_default_options="-J-Dfile.encoding=UTF-8 -J-XX:+UseStringDeduplication ...
+      ...
+      ````
+      - Sous Windows, le fichier se trouve en suivant un chemin du type `C:\Program Files\NetBeans-13\netbeans\etc>`. Pour modifier le fichier vous pouvez utiliser Bloc-notes/NodePad :
+        - (Bloc-notes) Dans l'écran de démarrage de Windows 11, chercher l'application Bloc-notes, cliquer droit sur l'icône et l'exécuter en tant qu'administrateur.
+        - (NotePad) Ouvrir un PowerShell en mode administrateur et lancer la commande : `notepad netbeans.conf`.
+      - Sous Linux, le fichier se trouve dans `.../netbeans/etc` (Mais en principe le problème ne se pose pas, l'encodage est déjà souvent par défaut UTF-8)
+
 
 # Windows 10 :
 - Sous windows :`Get-FileHash Apache-NetBeans-12.5-bin-windows-x64.exe -Algorithm SHA512 | Format-List`
@@ -32,6 +43,8 @@
      [[-Algorithm] <String>]
      [<CommonParameters>]
   ```
+
+- Enfin sous Windows, veillez à forcer l'éxécution de la JVM (Java Virtual Machine) en mode `utf-8` :
 
 ⚠️ La commande `certutil` semble ne plus fonctionner sous PowerShell.
 - Sous windows : `certutil.exe -hashfile Apache-NetBeans-12.0-bin-windows-x64.exe SHA512`
