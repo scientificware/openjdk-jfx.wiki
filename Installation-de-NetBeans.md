@@ -13,7 +13,7 @@
   - Sous Linux, le fichier se trouve dans `.../netbeans/etc` (Mais en principe le problème ne se pose pas, l'encodage est déjà souvent par défaut UTF-8)
 
 
-# Windows 10 :
+# Windows 11 :
 - Sous windows :`Get-FileHash Apache-NetBeans-12.5-bin-windows-x64.exe -Algorithm SHA512 | Format-List`
   - Valeurs acceptées pour le paramètre `-Algorithm` : `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`.
   - Sortie sur la console pour la commande donnée en exemple ci-dessus :
@@ -109,6 +109,6 @@
       Full documentation at: <http://www.gnu.org/software/coreutils/sha512sum>
       or available locally via: info '(coreutils) sha2 utilities'
       ```
-  - Clic droit sur le fichier, Propriétés, Sommes de contrôle.
-  - Clic droit à nouveau sur le fichier, Propriétés, Droits d'accès puis cocher la case "est exécutable".
-  - Double-clic pour lancer l'installation.
+  - Un mode fenêtre, clic droit sur le fichier, Propriétés, Sommes de contrôle.
+- Clic droit à nouveau sur le fichier, Propriétés, Droits d'accès puis cocher la case "est exécutable".
+- Double-clic pour lancer l'installation.
