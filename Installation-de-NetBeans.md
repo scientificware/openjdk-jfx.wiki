@@ -44,6 +44,8 @@
      [<CommonParameters>]
   ```
 
+- Double-clic pour lancer l'installation.
+
 - Enfin sous Windows, veillez à forcer l'éxécution de la JVM (Java Virtual Machine) en mode `utf-8` :
 
 ⚠️ La commande `certutil` semble ne plus fonctionner sous PowerShell.
@@ -108,3 +110,5 @@
       or available locally via: info '(coreutils) sha2 utilities'
       ```
   - Clic droit sur le fichier, Propriétés, Sommes de contrôle.
+  - Clic droit à nouveau sur le fichier, Propriétés, Droits d'accès puis cocher la case "est exécutable".
+  - Double-clic pour lancer l'installation.
