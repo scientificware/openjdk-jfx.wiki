@@ -7,10 +7,10 @@
       netbeans_default_options="-J-Dfile.encoding=UTF-8 -J-XX:+UseStringDeduplication ...
       ...
       ````
-      - Sous Windows, le fichier se trouve en suivant un chemin du type `C:\Program Files\NetBeans-13\netbeans\etc>`. Pour modifier le fichier vous pouvez utiliser Bloc-notes/NodePad :
-        - (Bloc-notes) Dans l'écran de démarrage de Windows 11, chercher l'application Bloc-notes, cliquer droit sur l'icône et l'exécuter en tant qu'administrateur.
-        - (NotePad) Ouvrir un PowerShell en mode administrateur et lancer la commande : `notepad netbeans.conf`.
-      - Sous Linux, le fichier se trouve dans `.../netbeans/etc` (Mais en principe le problème ne se pose pas, l'encodage est déjà souvent par défaut UTF-8)
+  - Sous Windows, le fichier se trouve en suivant un chemin du type `C:\Program Files\NetBeans-13\netbeans\etc>`. Pour modifier le fichier vous pouvez utiliser Bloc-notes/NodePad :
+    - (Bloc-notes) Dans l'écran de démarrage de Windows 11, chercher l'application Bloc-notes, cliquer droit sur l'icône et l'exécuter en tant qu'administrateur.
+    - (NotePad) Ouvrir un PowerShell en mode administrateur et lancer la commande : `notepad netbeans.conf`.
+    - Sous Linux, le fichier se trouve dans `.../netbeans/etc` (Mais en principe le problème ne se pose pas, l'encodage est déjà souvent par défaut UTF-8)
 
 
 # Windows 10 :
