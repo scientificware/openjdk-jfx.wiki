@@ -1,3 +1,18 @@
+Informations concernant l'installation d'un pilote nvidia :
+----
+- [Mageia Forum : NVidia GeForce RTX 3050 not supported in Mageia 8](https://forums.mageia.org/en/viewtopic.php?f=23&t=14555)
+
+- [Problème démarrage post installation](https://www.mageialinux-online.org/forum/topic-29244+probleme-demarrage-post-installation.php)
+  > ...
+  >
+  >Si c'est la fenêtre graphique (cela expliquer pourquoi il y a plainte du serveur lancé), il faudrait regarder dans `/home/mon_user/` s'il existe un fihier `.Xauthority` (on peut essayer de le renommer/supprimer).
+  >
+  >`mon_user` est un exemple, il faut le remplacer par l'identifiant de l'utilisateur qui n'arrive pas à se connecter.
+  >```
+  >ls /home/mon_user/.Xauthority*
+  >mv /home/mon_user/.Xauthority /home/mon_user/.Xauthority.old
+  >```
+
 Informations concernant la configuation de Mageia 7.0 pour la construction de OpenJDK
 ----
 
