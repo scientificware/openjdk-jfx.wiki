@@ -39,7 +39,6 @@ lib64gtk+2.0-devel|Development files for GTK+ (GIMP ToolKit) applications|
 lib64gtk+3.0-devel|Development files for GTK+ (GIMP ToolKit) applications |
 lib64xtst-devel|Development files for libxtst|  
 lib64udev-devel|udev library development files|  
-
 gcc-c++|C++ support for gcc |  
   |. |  
   |**To build WebKit**|
