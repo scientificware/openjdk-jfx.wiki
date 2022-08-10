@@ -49,7 +49,22 @@
   ```
   git remote add upstream https://github.com/scientificware/jfx.git
   ```
-
+- Vérifier que ce nouveau dépôt distant est bien ajouté à la configuration du dépôt :
+  ```
+  git config -l
+  user.email=info@scientificware.com
+  core.editor=kwrite
+  core.repositoryformatversion=0
+  core.filemode=true
+  core.bare=false
+  core.logallrefupdates=true
+  remote.origin.url=https://github.com/openjdk/jfx.git
+  remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+  branch.master.remote=origin
+  branch.master.merge=refs/heads/master
+  remote.upstream.url=https://github.com/scientificware/jfx.git
+  remote.upstream.fetch=+refs/heads/*:refs/remotes/upstream/*
+  ```
 - Verify the new upstream repository you've specified for your fork.
   ```
   git remote -v
