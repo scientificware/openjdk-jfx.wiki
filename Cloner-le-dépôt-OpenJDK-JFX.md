@@ -5,10 +5,30 @@
 
 - Open a terminal in the folder where you want to clone the repository.
 ![screenshot_20180705_071147](https://user-images.githubusercontent.com/19194678/42303924-dfda33a2-8023-11e8-8ae3-af811c438225.png)
-- Cloner le dépôt maître.
+- Créer un nouveau dossier dans `Documents` par exemple `openjfx-sources`.
+- Se placer dans le dossier `openjfx-sources` pour effectuer les tâches suivantes :
+- Vérifier la configuration de git :
+  ```
+  git config -l
+  user.name=Guy Abossolo Foh - ScientificWare
+  user.email=info@scientificware.com
+  core.editor=kwrite
+  core.repositoryformatversion=0
+  core.filemode=true
+  core.bare=false
+  core.logallrefupdates=true
+  remote.origin.url=https://github.com/openjdk/jdk.git
+  remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+  branch.master.remote=origin
+  branch.master.merge=refs/heads/master
+  ```
+  - Vérigier que le nom d'utilisateur est également bien renseigné.
+  - Vérigier que l'adresse mail est également bien renseignée.
+  - Vérifier que l'éditeur est kwrite.
+  - Sinon les configurer comme indiqué dans Git en Vrac.
+- Cloner le dépôt master.
   - Clone the official repository
-    ```git clone https://github.com/openjdk/jfx.git```
- 
+    ```git clone https://github.com/openjdk/jfx.git``` 
   - Or clone your repository with your adress
     ```git clone https://github.com/scientificware/jfx.git```
 - List the current configured remote repository for your fork. Dans le cas d'un clone du dépôt d'adresse `https://github.com/openjdk/jfx.git` , on a :
