@@ -31,6 +31,12 @@
     ```git clone https://github.com/openjdk/jfx.git``` 
   - Or clone your repository with your adress
     ```git clone https://github.com/scientificware/jfx.git```
+- A ce stade le dépôt que nous venons de créer localement doit contenir qu'une seule branche, la branche `master` :
+  ```
+  git branch
+  * master
+  ```
+  L'astérique indique que c'est le cas et que nous sommes bien positionné sur cette branche.
 - List the current configured remote repository for your fork. Dans le cas d'un clone du dépôt d'adresse `https://github.com/openjdk/jfx.git` , on a :
   ````
   git remote -v
