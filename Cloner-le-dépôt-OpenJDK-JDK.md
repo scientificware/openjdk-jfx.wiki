@@ -97,3 +97,12 @@
   ```
   git branch -D WebCorePatch2018062102_work
   ```
+
+
+# Compilation
+1. Installer 
+   - `autoconf`,
+   - `lib64cups2-devel`(CUPS printing system - development environment​),
+   - java 18+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-18.0.2`
+2. Puis lancer `./configure` 
+3. Puis `make images`       
