@@ -110,4 +110,5 @@
 5. Pour commiter des modifications utiliser : `git gui`
    - Cliquer sur le logo du fichier pour l'indexer.
    - Compléter le champ des commentaires.
-   - Puis commiter.     
+   - Puis commiter.   
+     ![Screenshot_20220919_035354](https://user-images.githubusercontent.com/19194678/190938915-9e21e291-5cc5-4dd1-b868-a73f788d1a55.png)
