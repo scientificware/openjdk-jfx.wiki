@@ -106,4 +106,8 @@
    - java 18+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-18.0.2`
 2. Puis lancer `./configure` 
 3. Puis `make images`
-4. Enfin lancer les tests `make run-test-tier1`       
+4. Enfin lancer les tests `make run-test-tier1`
+5. Pour commiter des modifications utiliser : `git gui`
+   - Cliquer sur le logo du fichier pour l'indexer.
+   - Compléter le champ des commentaires.
+   - Puis commiter.     
