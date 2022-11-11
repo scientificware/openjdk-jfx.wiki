@@ -103,7 +103,7 @@
 1. Installer 
    - `autoconf`,
    - `lib64cups2-devel`(CUPS printing system - development environment​),
-   - java 18+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-19.0.1`
+   - java 19+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-19.0.1`
 2. Puis lancer `./configure` 
 3. Puis `make images`
 4. Enfin lancer les tests `make run-test-tier1`
