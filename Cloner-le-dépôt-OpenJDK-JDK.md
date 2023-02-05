@@ -108,7 +108,7 @@
 3. Puis `make images`
 4. Enfin lancer les tests `make run-test-tier1`
 5. Si un message annonce l'absence de `jtreg` alors :
-   - Télécharger jtreg à l'adresse : https://ci.adoptopenjdk.net/view/Dependencies/job/dependency_pipeline/lastSuccessfulBuild/artifact/jtreg/
+   - Télécharger jtreg à l'adresse : [adoptopenjdk.net](https://ci.adoptopenjdk.net/view/Dependencies/job/dependency_pipeline/lastSuccessfulBuild/artifact/jtreg/)
    - l'extraire dans le dossier Document par exemple.
    - relancer la configuration avec la commande `./configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
