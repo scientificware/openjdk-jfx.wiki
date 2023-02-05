@@ -22,8 +22,8 @@
   branch.master.remote=origin
   branch.master.merge=refs/heads/master
   ```
-  - Vérigier que le nom d'utilisateur est également bien renseigné.
-  - Vérigier que l'adresse mail est également bien renseignée.
+  - Vérifier que le nom d'utilisateur est également bien renseigné.
+  - Vérifier que l'adresse mail est également bien renseignée.
   - Vérifier que l'éditeur est kwrite. Pour l'éditeur KWrite ne pas oublier de vérifier qu'il est configuré pour ne pas ajouter d'espace en fin de fichier et que les espaces additionnels sont bien supprimés lors de l'enregistrement: Configuration - Configurer l'éditeur - Ouvrir/Enregister. Puis configurer comme sur la capture d'écran ci-dessous.
     ![Screenshot_20220911_125656](https://user-images.githubusercontent.com/19194678/189524114-526e7203-c418-4778-9db0-330ba79a4d2c.png)
   - Sinon les configurer comme indiqué dans Git en Vrac.
