@@ -48,7 +48,7 @@ gui.geometry=1045x475+417+99 221 219
 `git push origin develop -f`
 
 
-utilisation de SSH :
+# Utilisation de SSH :
 
 Document de référence pour GitHub : [Authentification](https://docs.github.com/fr/authentication)
 
