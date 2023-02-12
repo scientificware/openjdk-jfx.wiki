@@ -1,3 +1,5 @@
+# Commandes Git usuelles :
+
 Affichage des différentes branches du projet : `git branch`
 ```
 [scientificware2016@localhost openjdk-jfx-compile (develop)]$ git branch
@@ -53,6 +55,7 @@ gui.geometry=1045x475+417+99 221 219
 Document de référence pour GitHub : [Authentification](https://docs.github.com/fr/authentication)
 
 1. Se placer dans le répertoire racine de l'utilisateur.
+1. `$ ssh-keygen -t ed25519 -C "your_email@example.com"`
 1. `cat ~/.ssh/id_ed25519.pub`
 1. `ls -al ~/.ssh`
 1. `eval "$(ssh-agent -s)"`
