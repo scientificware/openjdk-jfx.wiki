@@ -10,6 +10,14 @@
 - Vérifier la configuration de git :
   ```
   git config -l
+
+  user.name=Guy Abossolo Foh - ScientificWare
+  user.email=info@scientificware.com
+  core.editor=kwrite
+
+
+
+
   user.name=Guy Abossolo Foh - ScientificWare
   user.email=info@scientificware.com
   core.editor=kwrite
