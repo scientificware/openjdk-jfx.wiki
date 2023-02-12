@@ -52,9 +52,9 @@ gui.geometry=1045x475+417+99 221 219
 
 Document de référence pour GitHub : [Authentification](https://docs.github.com/fr/authentication)
 
-Se placer dans le répertoire racine de l'utilisateur.
-`cat ~/.ssh/id_ed25519.pub`
-`ls -al ~/.ssh`
-`eval "$(ssh-agent -s)"`
-`ssh-add ~/.ssh/id_ed25519`
-`git push upstream scientificware-patch-002-CSS-add_missing_named_color`
+1. Se placer dans le répertoire racine de l'utilisateur.
+1. `cat ~/.ssh/id_ed25519.pub`
+1. `ls -al ~/.ssh`
+1. `eval "$(ssh-agent -s)"`
+1. `ssh-add ~/.ssh/id_ed25519`
+1. `git push upstream scientificware-patch-002-CSS-add_missing_named_color`
