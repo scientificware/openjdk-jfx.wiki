@@ -106,6 +106,14 @@
   git branch -D WebCorePatch2018062102_work
   ```
 
+- Mettre à jour la branche `master`.
+  - Vérifier dans quelle branche on se trouve : `git branch`
+  - Si ce n'est pas la branche `master` : `git checkout master`
+  - Vérifier à nouveau dans quelle branche on se trouve : `git branch`
+  - Si c'est la branche `master` : `git pull origin master`
+  
+  `
+
 
 # Compilation
 1. Installer 
