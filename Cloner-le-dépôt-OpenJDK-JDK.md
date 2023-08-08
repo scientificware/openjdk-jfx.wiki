@@ -124,8 +124,11 @@
 3. Puis `make images`
 4. Enfin lancer les tests `make run-test-tier1`
 5. Si un message annonce l'absence de `jtreg` alors :
-   - Télécharger jtreg à l'adresse : [AdoptOpenJDK](https://ci.adoptopenjdk.net/view/Dependencies/job/dependency_pipeline/lastSuccessfulBuild/artifact/jtreg/)
-   - l'extraire dans le dossier Document par exemple.
+   - Télécharger jtreg à l'adresse : [GitHub OpenJDK jtreg](https://github.com/openjdk/jtreg/tags)
+   - l'extraire dans le dossier `Documents/jtreg-jtreg-7.3-1` par exemple.
+   - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.3-1`
+   - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-20.0.2
+`  - Copier le contenu de `Documents/jtreg-jtreg-7.3-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - relancer la configuration avec la commande `./configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
 5. Pour commiter des modifications utiliser : `git gui`
