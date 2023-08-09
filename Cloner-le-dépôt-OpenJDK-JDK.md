@@ -120,7 +120,7 @@
    - `autoconf`,
    - `lib64cups2-devel`(CUPS printing system - development environment​),
    - java 20+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-20.0.2`
-2. Puis lancer `./configure` 
+2. Puis lancer : `make reconfigure` ou `./configure` 
 3. Puis `make images`
 4. Enfin lancer les tests `make run-test-tier1`
 5. Si un message annonce l'absence de `jtreg` alors :
@@ -129,7 +129,7 @@
    - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.3-1`
    - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-20.0.2
 `  - Copier le contenu de `Documents/jtreg-jtreg-7.3-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
-   - relancer la configuration avec la commande `./configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
+   - relancer la configuration avec la commande : `make reconfigure` ou `./configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
 5. Pour commiter des modifications utiliser : `git gui`
    - Cliquer sur le logo du fichier pour l'indexer.
