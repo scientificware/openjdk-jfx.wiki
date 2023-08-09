@@ -131,7 +131,7 @@
 `  - Copier le contenu de `Documents/jtreg-jtreg-7.3-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - relancer la configuration avec la commande : `make reconfigure` ou `./configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
-5. Pour commiter des modifications utiliser : `git gui`
+5. Pour commiter des modifications, utiliser : `git gui`
    - Cliquer sur le logo du fichier pour l'indexer.
    - Compléter le champ des commentaires.
    - Puis commiter.   
