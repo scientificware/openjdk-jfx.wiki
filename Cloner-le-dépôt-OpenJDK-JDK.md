@@ -115,8 +115,9 @@
 - Mettre à jour la branche de travail sur laquelle on se trouve avec le `master` local.
   - mettre à jour la branche locacle avec la branche distante : `git pull upstream ...`
   - `git merge master -m 'Merge master'`
-  
-  `
+
+- Comparer la branche sur laquelle on se trouver avec la branche `git diff upstream/scientificware-patch-003-CSS-add_4_8_digits_hex_coded_color` du dépôt distant désigné par `upstream`  
+  - `git diff upstream/scientificware-patch-003-CSS-add_4_8_digits_hex_coded_color`
 
 
 # Compilation
