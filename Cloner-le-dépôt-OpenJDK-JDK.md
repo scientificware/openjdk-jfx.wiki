@@ -119,6 +119,8 @@
 - Comparer la branche sur laquelle on se trouver avec la branche `git diff upstream/scientificware-patch-003-CSS-add_4_8_digits_hex_coded_color` du dépôt distant désigné par `upstream`  
   - `git diff upstream/scientificware-patch-003-CSS-add_4_8_digits_hex_coded_color`
 
+- Comparer la branche sur laquelle on se trouve avec la branche distante, seulement au niveau des fichiers `java` : 
+  - `git diff origin/master *.java`
 
 # Compilation
 1. Installer 
