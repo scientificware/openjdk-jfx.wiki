@@ -126,7 +126,7 @@
 1. Installer 
    - `autoconf`,
    - `lib64cups2-devel`(CUPS printing system - development environment​),
-   - java 20+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-20.0.2`
+   - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
 2. Puis lancer : `make reconfigure` ou `./configure` 
 3. Puis `make images`
 4. Enfin lancer les tests `make run-test-tier1`
