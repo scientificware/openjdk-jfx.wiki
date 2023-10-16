@@ -131,6 +131,7 @@
    - `autoconf`,
    - `fontconfig`
    - `lib64cups2-devel`(CUPS printing system - development environment​),
+   - `lib64xtst-devel`
    - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
 2. Puis lancer : `make reconfigure` ou `./configure` 
 3. Puis `make images`
