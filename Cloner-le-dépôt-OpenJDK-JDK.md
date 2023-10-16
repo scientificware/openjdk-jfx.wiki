@@ -123,7 +123,9 @@
   - `git diff origin/master *.java`
 
 # Compilation
-1. Installer 
+1. Installer
+   |Name|Package Name|Description|
+   |----|----|----|
    |make|`make`|A GNU tool which simplifies the build process for users​|
    |clang|`clang`|A C language family front-end for LLVM​|
    |gcc|`gcc`|GNU Compiler Collection​ ﻿ |
