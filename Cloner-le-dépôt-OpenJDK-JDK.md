@@ -125,6 +125,7 @@
 # Compilation
 1. Installer 
    - `make`,
+   - `clang`,
    - `gcc`,
    - `gcc++`,
    - `autoconf`,
