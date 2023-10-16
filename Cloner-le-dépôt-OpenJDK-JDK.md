@@ -124,14 +124,14 @@
 
 # Compilation
 1. Installer 
-   - `make`,
-   - `clang`,
-   - `gcc`,
-   - `gcc++`,
-   - `autoconf`,
-   - `fontconfig`
-   - `lib64cups2-devel`(CUPS printing system - development environment​),
-   - `lib64xtst-devel`
+   |make|`make`|A GNU tool which simplifies the build process for users​|
+   |clang|`clang`|A C language family front-end for LLVM​|
+   |gcc|`gcc`|GNU Compiler Collection​ ﻿ |
+   |gcc++|`gcc-c++`| C++ support for gcc​|       
+   |Autoconf|`autoconf`|A GNU tool for automatically configuring source code​|
+   |Fontconfig|`lib64fontconfig-devel`| Font configuration and customization library​|
+   |CUPS|`lib64cups2-devel`|CUPS printing system - development environment|
+   |X11|`lib64xtst-devel`|Development files for libxtst​|
    - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
 2. Puis lancer : `make reconfigure` ou `./configure` 
 3. Puis `make images`
