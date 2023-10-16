@@ -124,6 +124,8 @@
 
 # Compilation
 1. Installer 
+   - `make`,
+   - `gcc`,
    - `autoconf`,
    - `lib64cups2-devel`(CUPS printing system - development environment​),
    - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
