@@ -30,8 +30,8 @@
   branch.master.remote=origin
   branch.master.merge=refs/heads/master
   ```
-  - Vérigier que le nom d'utilisateur est également bien renseigné.
-  - Vérigier que l'adresse mail est également bien renseignée.
+  - Vérifier que le nom d'utilisateur est également bien renseigné.
+  - Vérifier que l'adresse mail est également bien renseignée.
   - Vérifier que l'éditeur est kwrite.
   - Sinon les configurer comme indiqué dans Git en Vrac.
 - Cloner le dépôt master.
