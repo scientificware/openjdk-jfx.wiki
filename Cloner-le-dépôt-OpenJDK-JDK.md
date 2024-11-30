@@ -135,10 +135,11 @@
    |CUPS|`lib64cups2-devel`|CUPS printing system - development environment|
    |X11|`lib64xtst-devel`|Development files for libxtst​|
    - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
-2. Puis lancer : `make reconfigure` ou `./configure` 
-3. Puis `make images`
-4. Enfin lancer les tests `make run-test-tier1`
-5. Si un message annonce l'absence de `jtreg` alors :
+1. Puis lancer : `make reconfigure` ou `./configure` 
+1. Puis `make images`
+1. Si un message d'erreur apparait lancer `make clean` puis reprendre à l'étape précédente.
+1. Enfin lancer les tests `make run-test-tier1`.
+1. Si un message annonce l'absence de `jtreg` alors :
    - Télécharger jtreg à l'adresse : [GitHub OpenJDK jtreg](https://github.com/openjdk/jtreg/tags)
    - l'extraire dans le dossier `Documents/jtreg-jtreg-7.3.1-1` par exemple.
    - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.3.1-1`
@@ -146,7 +147,7 @@
 `  - Copier le contenu de `Documents/jtreg-jtreg-7.3.1-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - relancer la configuration avec la commande : `make reconfigure` ou `bash configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
-5. Pour commiter des modifications, utiliser : `git gui`
+1. Pour commiter des modifications, utiliser : `git gui`
    - Cliquer sur le logo du fichier pour l'indexer.
    - Compléter le champ des commentaires.
    - Puis commiter.   
