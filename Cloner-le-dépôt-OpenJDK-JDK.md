@@ -150,7 +150,10 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
    |Fontconfig|`lib64fontconfig-devel`| Font configuration and customization library​|
    |CUPS|`lib64cups2-devel`|CUPS printing system - development environment|
    |X11|`lib64xtst-devel`|Development files for libxtst​|
-   - java 21+ et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-21`
+   - java 23+
+     - Télécharger jdk-23.0.1
+     - L'extrainre dans le dossier `/home/Documents/jdk-23.0.1`
+     - Et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-23.0.1`
 1. Puis lancer : `make reconfigure` ou `./configure` 
 1. Puis `make images`
 1. Si un message d'erreur apparait lancer `make clean` puis reprendre à l'étape précédente.
