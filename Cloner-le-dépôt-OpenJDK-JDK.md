@@ -173,5 +173,5 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
      ![Screenshot_20220919_035354](https://user-images.githubusercontent.com/19194678/190938915-9e21e291-5cc5-4dd1-b868-a73f788d1a55.png)
 
 # Écrire un test
-- Fonctionnement de JTreg :[An Introduction to jtreg](https://openjdk.org/projects/code-tools/jtreg/intro.html)
+- Fonctionnement de JTreg : [An Introduction to jtreg](https://openjdk.org/projects/code-tools/jtreg/intro.html)
 - Tag de JTreg : [The JDK Test Framework: Tag Language Specification](https://openjdk.org/jtreg/tag-spec.html) 
