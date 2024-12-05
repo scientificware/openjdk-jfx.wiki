@@ -152,7 +152,7 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
    |X11|`lib64xtst-devel`|Development files for libxtst​|
    - java 23+
      - Télécharger jdk-23.0.1
-     - L'extrainre dans le dossier `/home/Documents/jdk-23.0.1`
+     - L'extraire dans le dossier `/home/Documents/jdk-23.0.1`
      - Et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-23.0.1`
 1. Puis lancer : `make reconfigure` ou `./configure` 
 1. Puis `make images`
