@@ -160,10 +160,10 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
 1. Enfin lancer les tests `make run-test-tier1`.
 1. Si un message annonce l'absence de `jtreg` alors :
    - Télécharger jtreg à l'adresse : [GitHub OpenJDK jtreg](https://github.com/openjdk/jtreg/tags)
-   - l'extraire dans le dossier `Documents/jtreg-jtreg-7.3.1-1` par exemple.
-   - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.3.1-1`
+   - l'extraire dans le dossier `Documents/jtreg-jtreg-7.5-1` par exemple.
+   - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.5-1`
    - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-20.0.2
-`  - Copier le contenu de `Documents/jtreg-jtreg-7.3.1-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
+`  - Copier le contenu de `Documents/jtreg-jtreg-7.5-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - relancer la configuration avec la commande : `make reconfigure` ou `bash configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
 `
 1. Pour commiter des modifications, utiliser : `git gui`
