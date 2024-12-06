@@ -162,10 +162,9 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
    - Télécharger jtreg à l'adresse : [GitHub OpenJDK jtreg](https://github.com/openjdk/jtreg/tags)
    - l'extraire dans le dossier `Documents/jtreg-jtreg-7.5-1` par exemple.
    - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.5-1`
-   - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-20.0.2
-`  - Copier le contenu de `Documents/jtreg-jtreg-7.5-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
+   - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-23.0.1`
+   - Copier le contenu de `Documents/jtreg-jtreg-7.5-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - relancer la configuration avec la commande : `make reconfigure` ou `bash configure --with-jtreg=/home/scientificwaredev/Documents/jtreg
-`
 1. Pour commiter des modifications, utiliser : `git gui`
    - Cliquer sur le logo du fichier pour l'indexer.
    - Compléter le champ des commentaires.
