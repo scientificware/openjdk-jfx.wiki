@@ -108,11 +108,17 @@
   git branch -D WebCorePatch2018062102_work
   ```
 
-- Mettre à jour la branche `master`.
+- Mettre à jour la branche `master` du PC à partir du `master` du dépôt de référence.
   - Vérifier dans quelle branche on se trouve : `git branch`
   - Si ce n'est pas la branche `master` : `git checkout master`
   - Vérifier à nouveau dans quelle branche on se trouve : `git branch`
   - Si c'est la branche `master` : `git pull origin master`
+
+- Mettre à jour du `master` de mon dépot sur le serveur distant à partir du `master` du PC :
+  - Vérifier dans quelle branche on se trouve : `git branch`
+  - Si ce n'est pas la branche `master` : `git checkout master`
+  - Vérifier à nouveau dans quelle branche on se trouve : `git branch`
+  - Si c'est la branche `master` : `git push upstream master`
 
 - Mettre à jour la branche de travail sur laquelle on se trouve avec le `master` local.
   - mettre à jour la branche locacle avec la branche distante : `git pull upstream ...`
