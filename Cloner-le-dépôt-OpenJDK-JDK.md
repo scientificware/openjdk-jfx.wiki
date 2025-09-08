@@ -139,7 +139,7 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
 1. `git push upstream scientificware-patch-002-CSS-add_missing_named_color`
 
 Notes : 
-```
+
 La commande **`eval "$(ssh-agent -s)"`** est utilisée sous Linux (et autres systèmes Unix) pour démarrer un **agent SSH** et configurer les variables d'environnement nécessaires pour que votre session shell puisse communiquer avec cet agent.
 
 ### Explication détaillée :
@@ -172,7 +172,7 @@ Après cela, vos connexions SSH utiliseront l'agent pour authentifier automatiqu
 - Sous la plupart des distributions modernes, l'agent SSH est souvent démarré automatiquement au login.
 
 Vous utilisez souvent cette commande dans un contexte particulier (Git, serveurs distants, etc.) ?
-```
+
 
 
 # Compilation
