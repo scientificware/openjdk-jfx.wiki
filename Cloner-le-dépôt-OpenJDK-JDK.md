@@ -138,6 +138,43 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
       1. `ssh-add ~/.ssh/id_public_key_20241130`
 1. `git push upstream scientificware-patch-002-CSS-add_missing_named_color`
 
+Notes : 
+```
+La commande **`eval "$(ssh-agent -s)"`** est utilisée sous Linux (et autres systèmes Unix) pour démarrer un **agent SSH** et configurer les variables d'environnement nécessaires pour que votre session shell puisse communiquer avec cet agent.
+
+### Explication détaillée :
+
+- **`ssh-agent`** :
+  C'est un programme qui gère les clés privées SSH en mémoire. Il évite de devoir saisir votre phrase secrète (passphrase) à chaque fois que vous utilisez une clé SSH.
+
+- **`ssh-agent -s`** :
+  Cette option démarre l'agent SSH et affiche des commandes shell pour définir les variables d'environnement `SSH_AUTH_SOCK` et `SSH_AGENT_PID`. Ces variables permettent à d'autres programmes (comme `ssh` ou `git`) de communiquer avec l'agent.
+
+- **`eval`** :
+  La commande `eval` exécute les commandes générées par `ssh-agent -s` dans votre shell actuel. Sans `eval`, les variables d'environnement ne seraient pas définies dans votre session en cours.
+
+### À quoi ça sert ?
+- **Ajouter des clés SSH** :
+  Une fois l'agent démarré, vous pouvez ajouter vos clés privées avec `ssh-add ~/.ssh/id_rsa` (par exemple). L'agent retient la clé déchiffrée en mémoire, ce qui évite de ressaisir la phrase secrète à chaque utilisation.
+
+- **Faciliter les connexions SSH** :
+  Utile pour automatiser les connexions SSH (par exemple avec Git, Ansible, ou des scripts).
+
+### Exemple d'utilisation :
+```bash
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/ma_cle_privee
+```
+Après cela, vos connexions SSH utiliseront l'agent pour authentifier automatiquement.
+
+### Remarque :
+- L'agent SSH reste actif jusqu'à la fermeture de votre session shell ou jusqu'à ce que vous le tuiez manuellement (`ssh-agent -k`).
+- Sous la plupart des distributions modernes, l'agent SSH est souvent démarré automatiquement au login.
+
+Vous utilisez souvent cette commande dans un contexte particulier (Git, serveurs distants, etc.) ?
+```
+
+
 # Compilation
 1. Installer
    |Name|Package Name|Description|
