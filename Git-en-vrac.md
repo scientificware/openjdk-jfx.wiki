@@ -41,6 +41,10 @@ gui.geometry=1045x475+417+99 221 219
 
 ```
 
+Pour configurer l'éditeur par défaut par exemple `kwrite` :
+`git config --global core.editor "kwrite --wait"`
+
+
 `git pull upstream master`
 
 `git push origin master -f`
