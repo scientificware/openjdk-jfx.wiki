@@ -36,7 +36,7 @@
   - Vérifier que le nom d'utilisateur est également bien renseigné.
   - Vérifier que l'adresse mail est également bien renseignée.
   - Vérifier que l'éditeur est kwrite.
-  - Sinon les configurer comme indiqué dans Git en Vrac.
+  - Sinon les configurer comme indiqué dans Installation Git.
 - Cloner le dépôt master.
   Se placer dans le dossier `openjdk-sources` et saisir
   - Clone the official repository
