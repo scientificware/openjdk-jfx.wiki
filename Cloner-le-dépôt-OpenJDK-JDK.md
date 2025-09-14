@@ -143,6 +143,8 @@ Document de référence pour GitHub : [Authentification](https://docs.github.com
    1. Sinon étalir la connexion avec GitHub:
       1. `eval "$(ssh-agent -s)"`
       1. `ssh-add ~/.ssh/id_public_key_20241130`
+1. Modifier l'URM upstream pour pouvoir utiliser SSH : `git remote set-url upstream git@github.com:scientificware/jdk.git
+`
 1. `git push upstream scientificware-patch-002-CSS-add_missing_named_color`
 
 Notes : 
