@@ -196,6 +196,7 @@ Vous utilisez souvent cette commande dans un contexte particulier (Git, serveurs
    |Fontconfig|`lib64fontconfig-devel`| Font configuration and customization library​|
    |CUPS|`lib64cups2-devel`|CUPS printing system - development environment|
    |X11|`lib64xtst-devel`|Development files for libxtst​|
+   |ALSA|`lib64alsa2-devel`|Advanced Linux Sound Architecture|
    - java 23+
      - Télécharger jdk-24.0.2
      - L'extraire dans le dossier `/home/Documents/jdk-24.0.2`
