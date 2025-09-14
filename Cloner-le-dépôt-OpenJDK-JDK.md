@@ -197,9 +197,9 @@ Vous utilisez souvent cette commande dans un contexte particulier (Git, serveurs
    |CUPS|`lib64cups2-devel`|CUPS printing system - development environment|
    |X11|`lib64xtst-devel`|Development files for libxtst​|
    - java 23+
-     - Télécharger jdk-23.0.1
-     - L'extraire dans le dossier `/home/Documents/jdk-23.0.1`
-     - Et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-23.0.1`
+     - Télécharger jdk-24.0.2
+     - L'extraire dans le dossier `/home/Documents/jdk-24.0.2`
+     - Et mettre à jour la variable d'environement de manière provisoire avec `export JAVA_HOME=$HOME/Documents/jdk-24.0.2`
 1. Puis lancer : `make reconfigure` ou `./configure` 
 1. Puis `make images`
 1. Si un message d'erreur apparait lancer `make clean` puis reprendre à l'étape précédente.
@@ -208,7 +208,7 @@ Vous utilisez souvent cette commande dans un contexte particulier (Git, serveurs
    - Télécharger jtreg à l'adresse : [GitHub OpenJDK jtreg](https://github.com/openjdk/jtreg/tags)
    - l'extraire dans le dossier `Documents/jtreg-jtreg-7.5-1` par exemple.
    - Se rendre dans ce dossier : `cd /home/scientificwaredev/Documents/jtreg-jtreg-7.5-1`
-   - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-23.0.1`
+   - Lancer la commande : `sh make/build.sh --jdk /home/scientificwaredev/Documents/jdk-24.0.2`
    - Copier le contenu de `Documents/jtreg-jtreg-7.5-1/build/images/jtreg` dans `/home/scientificwaredev/Documents/jtreg`
    - Relancer la configuration avec la commande : `make reconfigure` ou `bash configure --with-jtreg=/home/scientificwaredev/Documents/jtreg`
    - Exemple : Dans le deux cas se placer dans le répertoire racine contenant `jdk`.
