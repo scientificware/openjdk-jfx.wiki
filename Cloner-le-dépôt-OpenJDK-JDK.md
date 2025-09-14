@@ -6,7 +6,7 @@
 - Open a terminal in the folder where you want to clone the repository.
 ![screenshot_20180705_071147](https://user-images.githubusercontent.com/19194678/42303924-dfda33a2-8023-11e8-8ae3-af811c438225.png)
 - Installer Git comme indiqué dans le Tutoriel Installation Git.
-- Créer deux dossiers dans `Documents` : 
+- Créer trois dossiers dans `Documents` : 
   - `openjdk-sources` qui contiendra le clone du répertoire.
   - `openjdk-compile-tests` qui contiendra les programmes de test.
 - Se placer dans le dossier `openjdk-sources` pour effectuer les tâches suivantes :
