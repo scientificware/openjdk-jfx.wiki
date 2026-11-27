@@ -39,7 +39,7 @@ L'amanach de Java permet d'avoir une vue de l'ensemble des versions et de leurs 
   Hash      : 329900A6673B237B502BDCF77BC334DA34BC91355C5FD2D457FC00F53FD71EF1
   Path      : C:\Users\ScientificWare\Downloads\openjdk-17.0.1_windows-x64_bin.zip
   ```
-- Utilisation de Get-FileHash 
+- Utilisation de [Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.6) 
   ```
   Get-FileHash
      [-Path] <String[]>
